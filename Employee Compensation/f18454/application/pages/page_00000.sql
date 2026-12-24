@@ -1,0 +1,29 @@
+prompt --application/pages/page_00000
+begin
+--   Manifest
+--     PAGE: 00000
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2026.04.07'
+,p_release=>'26.2.2'
+,p_default_workspace_id=>25991151980843501013
+,p_default_application_id=>18454
+,p_default_id_offset=>0
+,p_default_owner=>'WKSP_PL'
+);
+wwv_flow_imp_page.create_page(
+ p_id=>0
+,p_name=>'Global Page'
+,p_reload_on_submit=>null
+,p_warn_on_unsaved_changes=>null
+,p_autocomplete_on_off=>'OFF'
+,p_protection_level=>'D'
+,p_page_component_map=>'14'
+,p_created_on=>wwv_flow_imp.dz('20261221042031Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261221042031Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_last_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp.component_end;
+end;
+/
