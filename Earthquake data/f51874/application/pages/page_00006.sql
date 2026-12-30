@@ -1,0 +1,102 @@
+prompt --application/pages/page_00006
+begin
+--   Manifest
+--     PAGE: 00006
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2026.04.07'
+,p_release=>'26.2.2'
+,p_default_workspace_id=>25991151980843501013
+,p_default_application_id=>51874
+,p_default_id_offset=>0
+,p_default_owner=>'WKSP_PL'
+);
+wwv_flow_imp_page.create_page(
+ p_id=>6
+,p_name=>'USGS Earthquakes'
+,p_alias=>'USGS-EARTHQUAKES1'
+,p_step_title=>'USGS Earthquakes'
+,p_warn_on_unsaved_changes=>'N'
+,p_autocomplete_on_off=>'OFF'
+,p_step_template=>4075783602716660119
+,p_page_template_options=>'#DEFAULT#'
+,p_protection_level=>'C'
+,p_page_component_map=>'19'
+,p_created_on=>wwv_flow_imp.dz('20261221090008Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261223145537Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_last_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_plug(
+ p_id=>wwv_flow_imp.id(26058152182545208180)
+,p_plug_name=>'Breadcrumb'
+,p_static_id=>'breadcrumb'
+,p_region_template_options=>'#DEFAULT#:t-BreadcrumbRegion--useBreadcrumbTitle'
+,p_component_template_options=>'#DEFAULT#'
+,p_plug_template=>2534890969069732905
+,p_plug_display_sequence=>10
+,p_plug_display_point=>'REGION_POSITION_01'
+,p_plug_item_display_point=>'ABOVE'
+,p_menu_id=>wwv_flow_imp.id(26047629349005036272)
+,p_plug_source_type=>'NATIVE_BREADCRUMB'
+,p_menu_template_id=>4075790987805660140
+,p_created_on=>wwv_flow_imp.dz('20261221090009Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221090009Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_plug(
+ p_id=>wwv_flow_imp.id(26058174812169208749)
+,p_plug_name=>'USGS Earthquakes'
+,p_static_id=>'usgs-earthquakes'
+,p_region_template_options=>'#DEFAULT#'
+,p_plug_template=>4075786578761660127
+,p_plug_display_sequence=>10
+,p_plug_item_display_point=>'ABOVE'
+,p_location=>null
+,p_lazy_loading=>true
+,p_plug_source_type=>'NATIVE_MAP_REGION'
+,p_created_on=>wwv_flow_imp.dz('20261221090014Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221090348Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_map_region(
+ p_id=>wwv_flow_imp.id(26058174933579208749)
+,p_region_id=>wwv_flow_imp.id(26058174812169208749)
+,p_height=>640
+,p_navigation_bar_type=>'FULL'
+,p_navigation_bar_position=>'END'
+,p_init_position_zoom_type=>'QUERY_RESULTS'
+,p_layer_messages_position=>'BELOW'
+,p_legend_position=>'END'
+,p_features=>'SCALE_BAR:INFINITE_MAP:RECTANGLE_ZOOM'
+,p_updated_on=>wwv_flow_imp.dz('20261221090348Z')
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_map_region_layer(
+ p_id=>wwv_flow_imp.id(26058175052036208749)
+,p_map_region_id=>wwv_flow_imp.id(26058174933579208749)
+,p_name=>'USGS Earthquakes'
+,p_static_id=>'usgs-earthquakes'
+,p_layer_type=>'POINT'
+,p_display_sequence=>10
+,p_location=>'WEB_SOURCE'
+,p_web_src_module_id=>wwv_flow_imp.id(26057815906566182672)
+,p_use_local_sync_table=>false
+,p_geometry_column_data_type=>'LONLAT_COLUMNS'
+,p_longitude_column=>'PROPERTIES_CDI'
+,p_latitude_column=>'PROPERTIES_CDI'
+,p_point_display_type=>'SVG'
+,p_point_svg_shape=>'Default'
+,p_feature_clustering=>false
+,p_tooltip_adv_formatting=>false
+,p_info_window_adv_formatting=>false
+,p_legend_adv_formatting=>false
+,p_allow_hide=>true
+,p_updated_on=>wwv_flow_imp.dz('20261221090348Z')
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp.component_end;
+end;
+/

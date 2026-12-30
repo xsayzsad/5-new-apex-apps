@@ -1,0 +1,613 @@
+prompt --application/pages/page_00004
+begin
+--   Manifest
+--     PAGE: 00004
+--   Manifest End
+wwv_flow_imp.component_begin (
+ p_version_yyyy_mm_dd=>'2026.04.07'
+,p_release=>'26.2.2'
+,p_default_workspace_id=>25991151980843501013
+,p_default_application_id=>51874
+,p_default_id_offset=>0
+,p_default_owner=>'WKSP_PL'
+);
+wwv_flow_imp_page.create_page(
+ p_id=>4
+,p_name=>'USGS Earthquakes'
+,p_alias=>'USGS-EARTHQUAKES'
+,p_step_title=>'USGS Earthquakes'
+,p_autocomplete_on_off=>'OFF'
+,p_step_template=>4075783602716660119
+,p_page_template_options=>'#DEFAULT#'
+,p_protection_level=>'C'
+,p_page_component_map=>'18'
+,p_created_on=>wwv_flow_imp.dz('20261221085655Z')
+,p_last_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_last_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_plug(
+ p_id=>wwv_flow_imp.id(26059620448311562212)
+,p_plug_name=>'Breadcrumb'
+,p_static_id=>'breadcrumb'
+,p_region_template_options=>'#DEFAULT#:t-BreadcrumbRegion--useBreadcrumbTitle'
+,p_component_template_options=>'#DEFAULT#'
+,p_plug_template=>2534890969069732905
+,p_plug_display_sequence=>10
+,p_plug_display_point=>'REGION_POSITION_01'
+,p_plug_item_display_point=>'ABOVE'
+,p_menu_id=>wwv_flow_imp.id(26047629349005036272)
+,p_plug_source_type=>'NATIVE_BREADCRUMB'
+,p_menu_template_id=>4075790987805660140
+,p_created_on=>wwv_flow_imp.dz('20261221085656Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085656Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_page_plug(
+ p_id=>wwv_flow_imp.id(26059621215340562526)
+,p_plug_name=>'USGS Earthquakes'
+,p_static_id=>'usgs-earthquakes'
+,p_region_template_options=>'#DEFAULT#:t-IRR-region--hideHeader js-addHiddenHeadingRoleDesc'
+,p_plug_template=>2103954283454391425
+,p_plug_display_sequence=>10
+,p_plug_item_display_point=>'ABOVE'
+,p_location=>'WEB_SOURCE'
+,p_web_src_module_id=>wwv_flow_imp.id(26057815906566182672)
+,p_use_local_sync_table=>false
+,p_plug_source_type=>'NATIVE_IR'
+,p_prn_content_disposition=>'ATTACHMENT'
+,p_prn_units=>'INCHES'
+,p_prn_paper_size=>'LETTER'
+,p_prn_width=>11
+,p_prn_height=>8.5
+,p_prn_orientation=>'HORIZONTAL'
+,p_prn_page_header_font_color=>'#000000'
+,p_prn_page_header_font_family=>'Helvetica'
+,p_prn_page_header_font_weight=>'normal'
+,p_prn_page_header_font_size=>'12'
+,p_prn_page_footer_font_color=>'#000000'
+,p_prn_page_footer_font_family=>'Helvetica'
+,p_prn_page_footer_font_weight=>'normal'
+,p_prn_page_footer_font_size=>'12'
+,p_prn_header_bg_color=>'#EEEEEE'
+,p_prn_header_font_color=>'#000000'
+,p_prn_header_font_family=>'Helvetica'
+,p_prn_header_font_weight=>'bold'
+,p_prn_header_font_size=>'10'
+,p_prn_body_bg_color=>'#FFFFFF'
+,p_prn_body_font_color=>'#000000'
+,p_prn_body_font_family=>'Helvetica'
+,p_prn_body_font_weight=>'normal'
+,p_prn_body_font_size=>'10'
+,p_prn_border_width=>.5
+,p_prn_page_header_alignment=>'CENTER'
+,p_prn_page_footer_alignment=>'CENTER'
+,p_prn_border_color=>'#666666'
+,p_ai_enabled=>false
+,p_created_on=>wwv_flow_imp.dz('20261221085658Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet(
+ p_id=>wwv_flow_imp.id(26059621368011562526)
+,p_max_row_count_message=>'The maximum row count for this report is #MAX_ROW_COUNT# rows.  Please apply a filter to reduce the number of records in your query.'
+,p_no_data_found_message=>'No data found.'
+,p_pagination_type=>'ROWS_X_TO_Y'
+,p_pagination_display_pos=>'BOTTOM_RIGHT'
+,p_report_list_mode=>'TABS'
+,p_lazy_loading=>false
+,p_show_detail_link=>'N'
+,p_show_notify=>'Y'
+,p_download_formats=>'CSV:HTML:XLSX:PDF'
+,p_enable_mail_download=>'Y'
+,p_internal_uid=>26059621368011562526
+,p_created_on=>wwv_flow_imp.dz('20261221085658Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059623532995562538)
+,p_db_column_name=>'GEOMETRY'
+,p_display_order=>3
+,p_column_identifier=>'C'
+,p_column_label=>'Geometry'
+,p_allow_highlighting=>'N'
+,p_allow_ctrl_breaks=>'N'
+,p_allow_aggregations=>'N'
+,p_allow_computations=>'N'
+,p_allow_charting=>'N'
+,p_allow_group_by=>'N'
+,p_allow_hide=>'N'
+,p_column_type=>'CLOB'
+,p_heading_alignment=>'LEFT'
+,p_rpt_show_filter_lov=>'N'
+,p_use_as_row_header=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059622554642562533)
+,p_db_column_name=>'ID'
+,p_display_order=>1
+,p_column_identifier=>'A'
+,p_column_label=>'Id'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085658Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085658Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26247202250815706813)
+,p_db_column_name=>'LAT'
+,p_display_order=>89
+,p_column_identifier=>'AI'
+,p_column_label=>'Lat'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26247202123881706812)
+,p_db_column_name=>'LON'
+,p_display_order=>79
+,p_column_identifier=>'AH'
+,p_column_label=>'Lon'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26247201762474706808)
+,p_db_column_name=>'MAG'
+,p_display_order=>39
+,p_column_identifier=>'AD'
+,p_column_label=>'Mag'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26247201963357706810)
+,p_db_column_name=>'PLACE'
+,p_display_order=>59
+,p_column_identifier=>'AF'
+,p_column_label=>'Place'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059631939941562570)
+,p_db_column_name=>'PROPERTIES_ALERT'
+,p_display_order=>20
+,p_column_identifier=>'T'
+,p_column_label=>'Properties Alert'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059624269486562542)
+,p_db_column_name=>'PROPERTIES_CDI'
+,p_display_order=>5
+,p_column_identifier=>'E'
+,p_column_label=>'Properties Cdi'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059629566789562562)
+,p_db_column_name=>'PROPERTIES_CODE'
+,p_display_order=>15
+,p_column_identifier=>'O'
+,p_column_label=>'Properties Code'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059633898114562581)
+,p_db_column_name=>'PROPERTIES_DETAIL'
+,p_display_order=>24
+,p_column_identifier=>'X'
+,p_column_label=>'Properties Detail'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059629946571562563)
+,p_db_column_name=>'PROPERTIES_DMIN'
+,p_display_order=>16
+,p_column_identifier=>'P'
+,p_column_label=>'Properties Dmin'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059630718407562565)
+,p_db_column_name=>'PROPERTIES_FELT'
+,p_display_order=>17
+,p_column_identifier=>'Q'
+,p_column_label=>'Properties Felt'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059624693735562544)
+,p_db_column_name=>'PROPERTIES_GAP'
+,p_display_order=>6
+,p_column_identifier=>'F'
+,p_column_label=>'Properties Gap'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059625124305562546)
+,p_db_column_name=>'PROPERTIES_IDS'
+,p_display_order=>7
+,p_column_identifier=>'G'
+,p_column_label=>'Properties Ids'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059635189117562585)
+,p_db_column_name=>'PROPERTIES_MAGTYPE'
+,p_display_order=>26
+,p_column_identifier=>'Z'
+,p_column_label=>'Properties Magtype'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059626077757562550)
+,p_db_column_name=>'PROPERTIES_MMI'
+,p_display_order=>9
+,p_column_identifier=>'I'
+,p_column_label=>'Properties Mmi'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059626476650562552)
+,p_db_column_name=>'PROPERTIES_NET'
+,p_display_order=>10
+,p_column_identifier=>'J'
+,p_column_label=>'Properties Net'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059626838278562553)
+,p_db_column_name=>'PROPERTIES_NST'
+,p_display_order=>11
+,p_column_identifier=>'K'
+,p_column_label=>'Properties Nst'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059627760545562555)
+,p_db_column_name=>'PROPERTIES_RMS'
+,p_display_order=>12
+,p_column_identifier=>'L'
+,p_column_label=>'Properties Rms'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059628104874562557)
+,p_db_column_name=>'PROPERTIES_SIG'
+,p_display_order=>13
+,p_column_identifier=>'M'
+,p_column_label=>'Properties Sig'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059635969050562587)
+,p_db_column_name=>'PROPERTIES_SOURCES'
+,p_display_order=>27
+,p_column_identifier=>'AA'
+,p_column_label=>'Properties Sources'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059634368024562583)
+,p_db_column_name=>'PROPERTIES_STATUS'
+,p_display_order=>25
+,p_column_identifier=>'Y'
+,p_column_label=>'Properties Status'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059636769933562588)
+,p_db_column_name=>'PROPERTIES_TSUNAMI'
+,p_display_order=>28
+,p_column_identifier=>'AB'
+,p_column_label=>'Properties Tsunami'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059631547491562568)
+,p_db_column_name=>'PROPERTIES_TYPE'
+,p_display_order=>19
+,p_column_identifier=>'S'
+,p_column_label=>'Properties Type'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059633464647562579)
+,p_db_column_name=>'PROPERTIES_TYPES'
+,p_display_order=>23
+,p_column_identifier=>'W'
+,p_column_label=>'Properties Types'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059623806243562540)
+,p_db_column_name=>'PROPERTIES_TZ'
+,p_display_order=>4
+,p_column_identifier=>'D'
+,p_column_label=>'Properties Tz'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059637524216562590)
+,p_db_column_name=>'PROPERTIES_UPDATED'
+,p_display_order=>29
+,p_column_identifier=>'AC'
+,p_column_label=>'Properties Updated'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059629121337562560)
+,p_db_column_name=>'PROPERTIES_URL'
+,p_display_order=>14
+,p_column_identifier=>'N'
+,p_column_label=>'Properties Url'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085659Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26247201895132706809)
+,p_db_column_name=>'TIME'
+,p_display_order=>49
+,p_column_identifier=>'AE'
+,p_column_label=>'Time'
+,p_column_type=>'NUMBER'
+,p_heading_alignment=>'RIGHT'
+,p_column_alignment=>'RIGHT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26247202096759706811)
+,p_db_column_name=>'TITLE'
+,p_display_order=>69
+,p_column_identifier=>'AG'
+,p_column_label=>'Title'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_column(
+ p_id=>wwv_flow_imp.id(26059623187506562536)
+,p_db_column_name=>'TYPE'
+,p_display_order=>2
+,p_column_identifier=>'B'
+,p_column_label=>'Type'
+,p_column_type=>'STRING'
+,p_heading_alignment=>'LEFT'
+,p_use_as_row_header=>'N'
+,p_available_clientside=>'N'
+,p_created_on=>wwv_flow_imp.dz('20261221085658Z')
+,p_updated_on=>wwv_flow_imp.dz('20261221085658Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp_page.create_worksheet_rpt(
+ p_id=>wwv_flow_imp.id(26072439186834828551)
+,p_application_user=>'APXWS_DEFAULT'
+,p_report_seq=>10
+,p_report_alias=>'primary'
+,p_status=>'PUBLIC'
+,p_is_default=>'Y'
+,p_report_columns=>'ID:TYPE:GEOMETRY:PROPERTIES_TZ:PROPERTIES_CDI:PROPERTIES_GAP:PROPERTIES_IDS:PROPERTIES_MMI:PROPERTIES_NET:PROPERTIES_NST:PROPERTIES_RMS:PROPERTIES_SIG:PROPERTIES_URL:PROPERTIES_CODE:PROPERTIES_DMIN:PROPERTIES_FELT:PROPERTIES_TYPE:PROPERTIES_ALERT:PRO'
+||'PERTIES_TYPES:PROPERTIES_DETAIL:PROPERTIES_STATUS:PROPERTIES_MAGTYPE:PROPERTIES_SOURCES:PROPERTIES_TSUNAMI:PROPERTIES_UPDATED'
+,p_created_on=>wwv_flow_imp.dz('20261221094119Z')
+,p_updated_on=>wwv_flow_imp.dz('20261223145306Z')
+,p_created_by=>'JSAYURUSADEEPA@GMAIL.COM'
+,p_updated_by=>'JSAYURUSADEEPA@GMAIL.COM'
+);
+wwv_flow_imp.component_end;
+end;
+/
